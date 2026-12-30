@@ -10,7 +10,6 @@ blueprint:
       selector:
         entity:
           filter:
-            device_class: presence
             domain: binary_sensor
     input_illuminance_entity:
       name: Illuminance Sensor
